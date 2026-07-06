@@ -1,0 +1,34 @@
+# 权重与 checkpoint（体积大，单独传输）
+weights/
+*.pth
+*.pt
+*.ckpt
+
+# 数据集与伪标签（在 autodl-tmp，单独传输）
+# 见 MIGRATION.md
+
+# 训练产物
+LOCATE-main/save_models/
+LOCATE-main/logs/
+LOCATE-main/viz_occ/
+LOCATE-main/*_gt.t7
+LOCATE-main/save_preds/
+
+# Python / IDE
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.cursor/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# segment-anything 可新机器 git clone，不必入库
+# segment-anything/
